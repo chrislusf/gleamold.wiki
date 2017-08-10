@@ -1,1 +1,2 @@
-Welcome to the gleamold wiki!
+Welcome to the Gleamold wiki!
+
